@@ -14,7 +14,7 @@
 
 ### About Me
 
-- **Informatics Engineering Student** (Semester 6) at Universitas Medan Area.
+- **Informatics Engineering Student** (Semester 7) at Universitas Medan Area.
 - Passionate about **Full-Stack Development**, **Mobile Apps**, and **Artificial Intelligence / Machine Learning**.
 - **Currently Building:** Scalable web applications & exploring advanced ML solutions.
 - **Looking for:** AI/ML Engineering roles, Full-Stack Development opportunities, and Web Dev Internships.
