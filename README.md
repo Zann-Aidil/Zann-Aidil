@@ -1,22 +1,26 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Hi+there,+I'm+Fauzan+Aidil+Luthfi;Informatics+Engineering+Student;Web,+Mobile+%26+IoT+Developer" alt="Typing SVG" />
-</div>
+<p align="center">
+  <img src="./assets/banner-linkedin.jpg" alt="Fauzan Aidil Luthfi, AI Engineer, Fullstack Developer, Network Engineer, IT Support" width="100%" />
+</p>
 
-<h3 align="center">Building practical web, mobile, IoT, and machine learning projects.</h3>
+<h1 align="center">Hi, I'm Fauzan Aidil Luthfi</h1>
+<h3 align="center">AI Engineer | Fullstack Developer | Network Engineer | IT Support</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=0284C7&center=true&vCenter=true&width=640&lines=AI+Engineer+%26+Machine+Learning+Explorer;Fullstack+Web+%26+Flutter+Mobile+Developer;Network+Engineer+%26+IT+Support+Technician" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Zann-Aidil&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <a href="https://github.com/Zann-Aidil?tab=followers"><img src="https://img.shields.io/github/followers/Zann-Aidil?label=Follow&style=social" alt="GitHub followers" /></a>
   <a href="https://www.linkedin.com/in/fauzan-aidil-luthfi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:fauzanaidilluthfi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email fauzanaidilluthfi@gmail.com" /></a>
 </p>
 
----
+## Informatics Engineering Student at [Universitas Medan Area](https://uma.ac.id/)
 
-### About Me
-
-- Informatics Engineering student (Semester 7) at [Universitas Medan Area](https://uma.ac.id/).
-- Focused on full-stack web apps, REST APIs, Flutter mobile apps, ESP32/Arduino hardware prototypes, and applied machine learning.
-- Open to Web Development, Backend Engineering, and Junior AI/ML internship opportunities.
+- Currently in Semester 7, working on web applications, mobile apps, IoT prototypes, and local network utilities.
+- Interested in AI Engineering, Fullstack Development, Network Engineering, and IT Support roles.
+- Reach me directly via [LinkedIn](https://www.linkedin.com/in/fauzan-aidil-luthfi/) or email at `fauzanaidilluthfi@gmail.com`.
 
 ---
 
