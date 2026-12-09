@@ -1,24 +1,39 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Hi+there,+I'm+Fauzan+Aidil+Luthfi;Full-Stack+Developer;AI+%2F+ML+Engineer;Adaptive+%26+Collaborative+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Hi+there,+I'm+Fauzan+Aidil+Luthfi;Informatics+Engineering+Student;Web,+Mobile+%26+IoT+Developer" alt="Typing SVG" />
 </div>
 
-<h3 align="center">Crafting intelligent web, mobile, and AI solutions.</h3>
+<h3 align="center">Building practical web, mobile, IoT, and machine learning projects.</h3>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/fauzan-aidil-luthfi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://instagram.com/yourprofile"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="mailto:youremail@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Zann-Aidil&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://github.com/Zann-Aidil?tab=followers"><img src="https://img.shields.io/github/followers/Zann-Aidil?label=Follow&style=social" alt="GitHub followers" /></a>
+  <a href="https://www.linkedin.com/in/fauzan-aidil-luthfi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 ---
 
 ### About Me
 
-- **Informatics Engineering Student** (Semester 7) at Universitas Medan Area.
-- Passionate about **Full-Stack Development**, **Mobile Apps**, and **Artificial Intelligence / Machine Learning**.
-- **Currently Building:** Scalable web applications & exploring advanced ML solutions.
-- **Looking for:** AI/ML Engineering roles, Full-Stack Development opportunities, and Web Dev Internships.
-- **Fun Fact:** I love turning complex problems into elegant, intelligent, and scalable code.
+- Informatics Engineering student (Semester 7) at [Universitas Medan Area](https://uma.ac.id/).
+- Focused on full-stack web apps, REST APIs, Flutter mobile apps, ESP32/Arduino hardware prototypes, and applied machine learning.
+- Open to Web Development, Backend Engineering, and Junior AI/ML internship opportunities.
+
+---
+
+### Selected Portfolio
+
+| Project | Description | Repository | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **Silaras Sumut** | IT helpdesk and archive management system for Diskominfo North Sumatra | [GitHub](https://github.com/Zann-Aidil/Silaras-Sumut) | React, PHP, MySQL |
+| **ArduinoXSpotify** | OLED song lyrics display using ESP32 and Arduino | [GitHub](https://github.com/Zann-Aidil/ArduinoXSpotify) | C++, ESP32, OLED |
+| **Scare-Crow** | IoT smart scarecrow field monitoring prototype | [GitHub](https://github.com/Zann-Aidil/Scare-Crow) | PHP, IoT, ESP32 |
+| **Kasir Keripik Kentang** | Snack retail POS register with wholesale discount calculation and stock CRUD | [GitHub](https://github.com/Zann-Aidil/KasirKeripikKentang) | React, TypeScript, Tailwind |
+| **SiPerpus Sekolah Dasar** | Elementary school library catalog and per-class borrowing tracker | [GitHub](https://github.com/Zann-Aidil/SiPerpusSekolahDasar) | Next.js, TypeScript, Tailwind |
+| **SiAbsensi Guru SD** | Daily teacher attendance and monthly teaching-hour recap for primary schools | [GitHub](https://github.com/Zann-Aidil/SiAbsensiGuruSD) | PHP, MySQL, Docker |
+| **Lapor Aset Dinas Pendidikan** | School facility damage reporting API and urgency priority routing | [GitHub](https://github.com/Zann-Aidil/LaporAsetDinasPendidikan-) | TypeScript, Express, MySQL |
+| **Prediksi Volume Sampah** | Daily waste volume regression pipeline across neighborhood zones | [GitHub](https://github.com/Zann-Aidil/PrediksiVolumeSampah) | Python, Pandas, Scikit-Learn |
+| **Lapor Drainase Mobile** | Mobile app for reporting clogged drains and scheduling cleanup shifts | [GitHub](https://github.com/Zann-Aidil/lapor-drainase-mobile) | Flutter, Dart, Android |
+| **Pingmon Jaringan RT** | Local RT/RW Net access point ping monitor and IP block mapper | [GitHub](https://github.com/Zann-Aidil/pingmon-jaringan-rt) | Node.js, Express, MySQL |
 
 ---
 
@@ -27,51 +42,51 @@
 <details open>
   <summary><b>Frontend Development</b></summary>
   <br/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 </details>
 
 <details open>
   <summary><b>Backend Development</b></summary>
   <br/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </details>
 
 <details open>
   <summary><b>Mobile Development</b></summary>
   <br/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
 </details>
 
 <details open>
   <summary><b>AI, ML & Data Science</b></summary>
   <br/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </details>
 
 <details open>
   <summary><b>Database & DevOps</b></summary>
   <br/>
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </details>
 
 ---
@@ -79,29 +94,29 @@
 ### GitHub Analytics
 
 <div align="center">
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=Zann-Aidil&show_icons=true&theme=react&title_color=61dafb&icon_color=61dafb&text_color=ffffff&bg_color=151515&hide_border=true&count_private=true" alt="GitHub Stats" width="100%" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zann-Aidil&layout=compact&theme=react&title_color=61dafb&text_color=ffffff&bg_color=151515&hide_border=true" alt="Top Languages" width="100%" />
-      </td>
-    </tr>
-  </table>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zann-Aidil&theme=tokyonight" alt="GitHub Profile Summary" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zann-Aidil&theme=tokyonight" alt="GitHub Stats" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Zann-Aidil&theme=tokyonight&utc_offset=7" alt="Productive Time" width="48%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Zann-Aidil&theme=tokyonight" alt="Repos per Language" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Zann-Aidil&theme=tokyonight" alt="Most Commit Language" width="48%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zann-Aidil&theme=react&hide_border=true&background=151515&ring=61dafb&fire=61dafb&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=61dafb&sideLabels=61dafb&dates=ffffff" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zann-Aidil&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
+
 <div align="center">
-  <p>Visitor count</p>
-  <img src="https://profile-counter.glitch.me/Zann-Aidil/count.svg" alt="Profile views" />
-</div>
-<div align="center">
-  <i>"If your code doesn’t hit today, don’t worry. There are other ways to be useful</i>
+  <a href="https://github.com/Zann-Aidil"><img src="https://img.shields.io/github/last-commit/Zann-Aidil/Zann-Aidil?label=profile%20updated&style=flat-square" alt="Last Commit" /></a>
+  <br/><br/>
+  <i>"If your code doesn't hit today, don't worry. There are other ways to be useful."</i>
 </div>
