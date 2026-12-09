@@ -13,14 +13,14 @@
   <img src="https://komarev.com/ghpvc/?username=Zann-Aidil&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <a href="https://github.com/Zann-Aidil?tab=followers"><img src="https://img.shields.io/github/followers/Zann-Aidil?label=Follow&style=social" alt="GitHub followers" /></a>
   <a href="https://www.linkedin.com/in/fauzan-aidil-luthfi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:fauzanaidilluthfi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email fauzanaidilluthfi@gmail.com" /></a>
+  <a href="mailto:fauzanaidhil04@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email fauzanaidhil04@gmail.com" /></a>
 </p>
 
 ## Informatics Engineering Student at [Universitas Medan Area](https://uma.ac.id/)
 
 - Currently in Semester 7, working on web applications, mobile apps, IoT prototypes, and local network utilities.
 - Interested in AI Engineering, Fullstack Development, Network Engineering, and IT Support roles.
-- Reach me directly via [LinkedIn](https://www.linkedin.com/in/fauzan-aidil-luthfi/) or email at `fauzanaidilluthfi@gmail.com`.
+- Reach me directly via [LinkedIn](https://www.linkedin.com/in/fauzan-aidil-luthfi/) or email at `fauzanaidhil04@gmail.com`.
 
 ---
 
